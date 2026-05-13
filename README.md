@@ -133,6 +133,10 @@ streamlit run app.py
      - AI intelligence score
    - Produces the final intelligence verdict shown in the dashboard and report.
 
+## 📹 Demo
+
+👉 [Watch Demo on Loom](https://www.loom.com/share/8942b05713ed476ca973debf1ebc88ae)
+
 ## Future Roadmap
 
 - Telegram alerts for high-risk and high-opportunity market events
